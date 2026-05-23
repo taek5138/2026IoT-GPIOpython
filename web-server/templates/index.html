@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>RPI LED Control</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 50px; }
+        .btn { padding: 15px 30px; font-size: 18px; margin: 10px; cursor: pointer; border: none; border-radius: 5px; }
+        .on  { background-color: #4CAF50; color: white; }
+        .off { background-color: #f44336; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Raspberry Pi LED Control</h1>
+
+    <h2>LED 1 - Status: {{ led_status.led1 }}</h2>
+    <a href="/led1/on"><button class="btn on">LED1 ON</button></a>
+    <a href="/led1/off"><button class="btn off">LED1 OFF</button></a>
+
+    <h2>LED 2 - Status: {{ led_status.led2 }}</h2>
+    <a href="/led2/on"><button class="btn on">LED2 ON</button></a>
+    <a href="/led2/off"><button class="btn off">LED2 OFF</button></a>
+</body>
+</html>
